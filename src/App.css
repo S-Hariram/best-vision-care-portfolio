@@ -1,7 +1,121 @@
+/* Global Body Styling */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+section {
+  padding: 80px 0;
+}
+
+/* Alternate Section Backgrounds */
+section:nth-of-type(even) {
+  background-color: #e6f0fa; /* Light SBI Blue */
+}
+
+section:nth-of-type(odd) {
+  background-color: #ffffff;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #114e94;
+}
+
+p {
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+/* Footer Styling */
+footer {
+  background-color: #343a40;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+footer .social-icons a {
+  margin: 0 10px;
+  color: white;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+footer .social-icons a:hover {
+  color: #00aaff;
+}
+
+
+
+/* Scroll to Top Button */
+#topBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #114e94;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  border: none;
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#topBtn:hover {
+  background-color: #ffcc00;
+  color: #114e94;
+}
+
+/* App Component Styling */
 .App {
   text-align: center;
 }
 
+/* Carousel & Brand Section Enhancements */
+/* Styling for carousel images */
+.brand-image {
+  width: 200px; /* Set the image width */
+  height: 150px; /* Set the image height */
+  object-fit: cover; /* Ensure the image is cropped to fill the space */
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Optional: When the image is active, it can have a scale effect */
+.carousel-item.active .brand-image {
+  transform: scale(1.1); /* Slightly enlarges the image when active */
+}
+
+/* Styling for carousel navigation buttons (Left and Right Arrows) */
+.carousel-controls {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.carousel-controls button {
+  font-size: 24px; /* Bigger arrow size */
+  padding: 10px 20px;
+  border: none;
+  background: transparent;
+  color: #114e94; /* Color for the arrow */
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.carousel-controls button:hover {
+  color: #ffcc00; /* Hover effect color */
+}
+
+/* App Logo Animation */
 .App-logo {
   height: 40vmin;
   pointer-events: none;
@@ -34,5 +148,663 @@
   }
   to {
     transform: rotate(360deg);
+  }
+}
+/* Styling for the images to resize them correctly */
+.custom-image {
+  max-height: 300px;  /* Adjust the height as per your requirement */
+  object-fit: cover;  /* Ensures the images are scaled properly without distortion */
+  margin: 0 auto;  /* Center the image */
+}
+
+/* Styling for carousel navigation buttons */
+.carousel-control-prev, .carousel-control-next {
+  font-size: 30px; /* Larger arrow size */
+  background: transparent;
+  border: none;
+  color: #114e94; /* Blue color for the arrows */
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  padding: 10px;
+}
+
+/* Custom left and right button positioning */
+.custom-prev {
+  left: 15px; /* Adjust the distance from the left edge */
+}
+
+.custom-next {
+  right: 15px; /* Adjust the distance from the right edge */
+}
+
+/* Styling for the hover effect on the buttons */
+.carousel-control-prev:hover, .carousel-control-next:hover {
+  color: #ffcc00; /* Hover effect color */
+}
+/* Medium devices (tablets, small laptops) */
+@media (max-width: 991px) {
+  .about-box h2 {
+    font-size: 1.75rem;
+  }
+
+  .about-box p {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+}
+
+/* Small devices (phones) */
+@media (max-width: 768px) {
+  .about-box h2 {
+    font-size: 1.5rem;
+  }
+
+  .about-box p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    padding: 0 0.75rem;
+  }
+}
+
+/* Extra small phones */
+@media (max-width: 480px) {
+  .about-box h2 {
+    font-size: 1.3rem;
+  }
+
+  .about-box p {
+    font-size: 0.9rem;
+    padding: 0 0.5rem;
+  }
+}
+/* Nav bar Media Queries */
+/* Medium screens (≤ 991px) */
+@media (max-width: 991px) {
+  .navbar {
+    padding: 0.5rem 1rem;
+  }
+
+  .navbar .navbar-brand img {
+    width: 45px !important;
+    height: 45px !important;
+  }
+
+  #title {
+    font-size: 1.2rem !important;
+    margin: 0 0 0 0.5rem !important;
+    white-space: nowrap !important;
+  }
+
+  .navbar .nav-link {
+    font-size: 0.85rem !important;
+    padding: 0.25rem 0.4rem;
+  }
+
+  .navbar-nav {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    gap: 0.25rem !important;
+    overflow-x: auto !important;
+    scrollbar-width: none;
+  }
+  .navbar-nav::-webkit-scrollbar {
+    display: none !important;
+  }
+}
+
+/* Small screens (≤ 768px) */
+@media (max-width: 768px) {
+  .navbar .navbar-brand img {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  #title {
+    font-size: 1rem !important;
+    margin-left: 0.4rem;
+  }
+
+  .navbar .nav-link {
+    font-size: 0.55rem !important;
+    padding: 0.1rem 0.3rem;
+    width: 100% !important;
+  }
+
+  .navbar-nav {
+    gap: 0.2rem;
+  }
+}
+
+/* Extra small screens (≤ 480px) */
+
+/* Extra small screens (≤ 480px) */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0.4rem 0.5rem;
+  }
+
+  /* Adjust logo size for extra small screens */
+  .navbar .navbar-brand img {
+    width: 35px !important;
+    height: 35px !important;
+  }
+
+  /* Adjust title font size for extra small screens */
+  #title {
+    font-size: 0.85rem;
+    margin-left: 0.3rem; /* Keep it near the logo */
+  }
+
+  /* Navbar links font size adjustment */
+  .navbar .nav-link {
+    font-size: 0.50rem !important; /* Smaller font size for very small screens */
+    padding: 0.1rem 0.2rem;
+  }
+
+  .navbar-nav {
+    gap: 0.1rem;
+  }
+}
+/* === Extra small devices (phones, <576px) === */
+@media (max-width: 575.98px) {
+  .vision-row,
+  .mission-row {
+    display: flex !important;
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+
+  .vision-row .col-md-6,
+  .mission-row .col-md-6 {
+    width: 100% !important;
+  }
+
+  /* Reorder columns: heading first, image second, paragraph third */
+  .vision-row .col-md-6:nth-child(1),
+  .mission-row .col-md-6:nth-child(1) {
+    order: 1 !important; /* heading first */
+  }
+
+  .vision-row .col-md-6:nth-child(2),
+  .mission-row .col-md-6:nth-child(2) {
+    order: 3 !important; /* paragraph last */
+  }
+
+  /* Image comes second */
+  .vision-row .col-md-6 img,
+  .mission-row .col-md-6 img {
+    order: 2 !important; /* image second */
+  }
+
+  /* Inside text column: heading first, paragraph second */
+  .vision-heading {
+    order: 1 !important; /* Heading first */
+  }
+
+  .vision-paragraph {
+    order: 3 !important; /* Paragraph last */
+  }
+
+  .mission-heading {
+    order: 1 !important; /* Heading first */
+    font-size: large !important;
+  }
+
+  .mission-paragraph {
+    order: 3 !important; /* Paragraph last */
+  }
+
+  .vision-mission-img {
+    height: 150px !important;
+  }
+
+  .section-title {
+    font-size: 2rem !important;
+  }
+
+  p.text-justify {
+    font-size: 0.95rem !important;
+    padding: 0 1rem !important;
+  }
+}
+
+/* === Small to medium devices (phones/tablets, 576px–767px) === */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .vision-row,
+  .mission-row {
+    display: flex !important;
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+
+  .vision-row .col-md-6,
+  .mission-row .col-md-6 {
+    width: 100% !important;
+  }
+
+  /* Reorder columns: heading first, image second, paragraph third */
+  .vision-row .col-md-6:nth-child(1),
+  .mission-row .col-md-6:nth-child(1) {
+    order: 1 !important; /* heading first */
+  }
+
+  .vision-row .col-md-6:nth-child(2),
+  .mission-row .col-md-6:nth-child(2) {
+    order: 3 !important; /* paragraph last */
+  }
+
+  /* Image comes second */
+  .vision-row .col-md-6 img,
+  .mission-row .col-md-6 img {
+    order: 2 !important; /* image second */
+  }
+
+  .vision-heading {
+    order: 1 !important; /* Heading first */
+  }
+
+  .vision-paragraph {
+    order: 3 !important; /* Paragraph last */
+  }
+
+  .mission-heading {
+    order: 1 !important; /* Heading first */
+  }
+
+  .mission-paragraph {
+    order: 3 !important; /* Paragraph last */
+  }
+
+  .vision-mission-img {
+    height: 170px !important;
+  }
+
+  .section-title {
+    font-size: 2rem !important;
+  }
+
+  p.text-justify {
+    font-size: 1rem !important;
+    padding: 0 1.2rem !important;
+  }
+}
+
+/* === Medium to large devices (tablets/desktops, 768px–991px) === */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .vision-mission-img {
+    height: 220px !important;
+  }
+
+  .section-title {
+    font-size: 2rem !important;
+  }
+
+  p.text-justify {
+    font-size: 1.05rem !important;
+  }
+}
+
+/* === Large devices (desktops, ≥992px) === */
+@media (min-width: 992px) {
+  .vision-mission-img {
+    height: 250px !important;
+  }
+
+  .section-title {
+    font-size: 2rem !important;
+  }
+
+  p.text-justify {
+    font-size: 1.1rem !important;
+  }
+}
+
+/* Our Services */
+/* Extra Small Mobile (up to 480px) */
+@media (max-width: 480px) {
+  .service-img img {
+    height: 150px; /* Adjust image height for very small screens */
+    width: 100%; /* Make the image fill the width of the container */
+  }
+
+  .service-text h5 {
+    font-size: 1rem; /* Even smaller title for tiny screens */
+    margin-bottom: 0.5rem;
+  }
+
+  .service-text p {
+    font-size: 1rem; /* Adjust paragraph font size */
+    margin-bottom: 1rem;
+  }
+
+  .service-text ul {
+    padding-left: 1rem; /* Adjust list padding for very small screens */
+  }
+}
+/* Brand */
+/* --- Mobile Layout (up to 768px) --- */
+@media (max-width: 768px) {
+  /* Brands Section */
+  #brands {
+    padding: 2rem 1rem !important;
+  }
+
+  /* Title */
+  #brands h2 {
+    font-size: 2.5rem !important; /* Adjust font size for mobile */
+  }
+
+  /* Grid for brand logos */
+  .brands-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)) !important; /* Smaller grid items */
+    gap: 1rem !important; /* Reduce gap between items */
+  }
+
+  .brand-card img {
+    height: 60px !important; /* Adjust brand logo image size */
+  }
+
+  /* Full-width image (all brands) */
+  .all-brands-image img {
+    max-height: 500px !important; /* Smaller height for mobile */
+  }
+
+  /* Carousel section */
+  .carousel-wrapper {
+    max-width: 400px!important; /* Allow carousel to stretch on mobile */
+    margin: 0 auto !important;
+  }
+
+  .carousel-content img {
+    height: 250px !important; /* Smaller image for mobile */
+  }
+
+  .carousel-content p {
+    font-size: 1.95rem !important; /* Adjust font size for carousel text */
+  }
+
+  /* Carousel buttons */
+  .carousel-wrapper button {
+    font-size: 2rem !important; /* Adjust size of carousel buttons */
+    padding: 0.5rem 0.6rem !important; /* Smaller padding */
+  }
+
+  /* Adjust left and right button positions */
+  .carousel-wrapper button:first-of-type {
+    left: -30px !important;
+  }
+
+  .carousel-wrapper button:last-of-type {
+    right: -30px !important;
+  }
+}
+
+/* --- Extra Small Mobile Layout (up to 480px) --- */
+@media (max-width: 480px) {
+  /* Brands Section */
+  #brands {
+    padding: 1.5rem 0.5rem !important;
+  }
+
+  /* Title */
+  #brands h2 {
+    font-size: 2rem !important; /* Smaller title for extra small screens */
+  }
+
+  /* Grid for brand logos */
+  .brands-grid {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)) !important; /* Further reduce size of items */
+    gap: 0.8rem !important; /* Smaller gap */
+  }
+
+  .brand-card img {
+    height: 60px !important; /* Even smaller logo images */
+  }
+
+  /* Full-width image (all brands) */
+  .all-brands-image img {
+    max-height: 400px !important; /* Reduce the height of the full-width image */
+  }
+
+  /* Carousel section */
+  .carousel-wrapper {
+    max-width: 400px !important;
+    margin: 0 auto !important;
+  }
+
+  .carousel-content img {
+    height: 200px !important; /* Smaller image for extra small screens */
+  }
+
+  .carousel-content p {
+    font-size: 1.3rem !important; /* Even smaller font size */
+  }
+
+  /* Carousel buttons */
+  .carousel-wrapper button {
+    font-size: 1.8rem !important; /* Smaller buttons */
+    padding: 0.4rem 0.5rem !important;
+  }
+
+  .carousel-wrapper button:first-of-type {
+    left: -20px !important;
+  }
+
+  .carousel-wrapper button:last-of-type {
+    right: -20px !important;
+  }
+}
+
+/* --- Larger Screen Layout (Above 768px) --- */
+@media (min-width: 769px) {
+  /* Brands Section */
+  #brands {
+    padding: 3rem 3rem !important;
+  }
+
+  /* Title */
+  #brands h2 {
+    font-size: 3rem !important; /* Larger title on bigger screens */
+  }
+
+  /* Grid for brand logos */
+  .brands-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)) !important; /* More spread out grid on larger screens */
+    gap: 1.5rem !important;
+  }
+
+  .brand-card img {
+    height: 80px !important; /* Default size for logos */
+  }
+
+  /* Full-width image (all brands) */
+  .all-brands-image img {
+    max-height: 800px !important; /* Larger height for the full-width image */
+  }
+
+  /* Carousel section */
+  .carousel-wrapper {
+    max-width: 700px !important;
+    margin: 0 auto !important;
+  }
+
+  .carousel-content img {
+    height: 300px !important; /* Default carousel image size */
+  }
+
+  .carousel-content p {
+    font-size: 2.5rem !important; /* Larger font for carousel text */
+  }
+
+  /* Carousel buttons */
+  .carousel-wrapper button {
+    font-size: 2.5rem !important; /* Default button size */
+    padding: 0.6rem 0.8rem !important;
+  }
+
+  /* Adjust left and right button positions */
+  .carousel-wrapper button:first-of-type {
+    left: -40px !important;
+  }
+
+  .carousel-wrapper button:last-of-type {
+    right: -40px !important;
+  }
+}
+/* Testimonials */
+/* For smaller devices (up to 480px) */
+@media (max-width: 480px) {
+  .testimonial-box {
+    width: 95% !important; /* Make the testimonial box almost full-width on very small screens */
+    left: 50%;
+    transform: translateX(-50%) translateY(var(--stack-offset-y, 0px)) rotate(var(--stack-rotate, 0deg)) scale(1);
+    padding: 0.8rem !important; /* Slightly less padding for very small screens */
+  }
+}
+
+/* Extra large desktops (≥1200px) */
+@media (min-width: 1200px) {
+  footer {
+    padding: 2rem 4rem;
+  }
+
+  footer .social-icons a {
+    font-size: 2rem;
+  }
+
+  footer p {
+    font-size: 1.1rem;
+  }
+}
+
+/* Large devices (desktops, ≥992px and <1200px) */
+@media (max-width: 1199px) and (min-width: 992px) {
+  footer {
+    padding: 2rem 3rem;
+  }
+
+  footer .social-icons a {
+    font-size: 1.8rem;
+  }
+
+  footer p {
+    font-size: 1rem;
+  }
+}
+
+/* Medium devices (tablets, ≥768px and <992px) */
+@media (max-width: 991px) and (min-width: 768px) {
+  footer {
+    padding: 1.5rem 2rem;
+  }
+
+  footer .social-icons a {
+    font-size: 1.6rem;
+  }
+
+  footer p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Small devices (phones, <768px) */
+@media (max-width: 767px) {
+  footer {
+    padding: 1.2rem 1rem;
+  }
+
+  footer .social-icons {
+    gap: 12px;
+  }
+
+  footer .social-icons a {
+    font-size: 1.4rem;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Extra small devices (very small phones, <480px) */
+@media (max-width: 479px) {
+  footer {
+    padding: 1rem 0.5rem;
+  }
+
+  footer .social-icons {
+    gap: 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  footer .social-icons a {
+    font-size: 1.3rem;
+  }
+
+  footer p {
+    font-size: 0.85rem;
+  }
+}
+
+/* Contact */
+/* Tablets and below */
+@media (max-width: 991px) {
+  .contact-title {
+    font-size: 2rem;
+  }
+
+  .contact-description {
+    flex-direction: row;
+    text-align: left;
+    gap: 10px;
+  }
+
+  .contact-info,
+  .location-info {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 767px) {
+  .contact-title {
+    font-size: 1.8rem;
+  }
+
+  .contact-description {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .contact-icon {
+    margin-bottom: 8px;
+  }
+
+  .contact-info,
+  .location-info {
+    font-size: 0.95rem;
+    text-align: center;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 480px) {
+  .contact-title {
+    font-size: 1.6rem;
+  }
+
+  .contact-section {
+    padding: 40px 15px;
+  }
+
+  .contact-info,
+  .location-info {
+    font-size: 0.9rem;
   }
 }
