@@ -34,7 +34,7 @@ const VisionMission = () => {
           <div className="col-md-6 vision-img-col" data-aos="fade-right">
             <img
               src="/Vission.jpg"
-              alt="Vision"
+              alt="Our Vision for Excellence in Eye Care - Best Vision Care"
               className="img-fluid rounded vision-mission-img"
             />
           </div>
@@ -60,7 +60,7 @@ const VisionMission = () => {
           <div className="col-md-6 mission-img-col" data-aos="fade-left">
             <img
               src="/Mission.jpg"
-              alt="Mission"
+              alt="Our Mission - Quality Eye Care and Eyewear for All"
               className="img-fluid rounded vision-mission-img"
             />
           </div>

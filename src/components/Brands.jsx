@@ -46,7 +46,7 @@ const Brands = () => {
           <img
             key={`img-${currentIndex}`}
             src={brands[currentIndex].src}
-            alt={brands[currentIndex].name}
+            alt={`${brands[currentIndex].name} Eyewear - Available at Best Vision Care`}
             className="transition-all duration-300"
           />
           <p key={`text-${currentIndex}`} className="mt-3 text-2xl font-bold">

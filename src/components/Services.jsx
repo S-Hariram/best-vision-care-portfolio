@@ -103,7 +103,7 @@ const Services = () => {
                 className="service-img bounce-delayed"
                 style={{ animationDelay: `${index * 2}s` }}
               >
-                <img src={service.img} alt={service.title} />
+                <img src={service.img} alt={`${service.title} - Best Vision Care Chennai`} />
               </div>
               <div className="service-text">
                 {/* Apply GradientText to each service title */}
